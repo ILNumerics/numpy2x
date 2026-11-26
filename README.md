@@ -1,7 +1,7 @@
 # numpy2x
 
 **Your NumPy program runs its operations concurrently: Array Instruction Level Parallelism
-(AILP). One switch, two more cores, about 2x faster, with bit-identical results.**
+(AILP). One switch - two more cores, about 2x faster, with bit-identical results.**
 
 ```bash
 python -m numpy2x prog.py        # instead of: python prog.py
@@ -18,7 +18,7 @@ API: the same code, the same results down to the last bit, in less time. Free: C
 license for the code; the patent license ([PATENTS](PATENTS)) allows use with two worker
 threads per process, also in your own cloud applications, but not on clusters.
 
-## How it works, in one paragraph
+## How it works, TL;DR
 
 numpy2x adds AILP to NumPy: every NumPy operation (`a +
 b`, `np.sin(x)`, `x.sum(axis=0)`, `a @ b`, ...) becomes a small task. Your Python thread only
